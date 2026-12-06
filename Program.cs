@@ -10,4 +10,3 @@ for (int i = 0; i < file.Length; i++)
 			file[i] = file[i].Substring(0, (p - 1)) + "\n" + file[i].Substring(p, (file[i].Length - p));
 			for (int j = 0; j < p; j++)
 		{}}}}
-	// leichte Änderung
