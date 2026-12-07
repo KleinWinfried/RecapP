@@ -11,8 +11,8 @@ for (int i = 0; i < file.Length; i++)
 			int space = 0;
 			for (int j = 0; j < p; j++)
 			{
-				if (file[i][j] = ' ') space++;
-				else if (file[i][j] = '	') space += 4;
+				if (file[i][j] == ' ') space++;
+				else if (file[i][j] == '	') space += 4;
 				else
 				{					
 					correct = false;
@@ -26,4 +26,4 @@ for (int i = 0; i < file.Length; i++)
 		}
 	}
 }
-File.WriteAllLines("recap.txt", file)
+File.WriteAllLines("recap.txt", file);
