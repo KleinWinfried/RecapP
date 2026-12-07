@@ -12,7 +12,7 @@ for (int i = 0; i < file.Length; i++)
 			for (int j = 0; j < p; j++)
 			{
 				if (file[i][j] == ' ') space++;
-				else if (file[i][j] == '	') space += 4;
+				else if (file[i][j] = '	') space += 4;
 				else
 				{					
 					correct = false;
