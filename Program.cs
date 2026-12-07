@@ -26,4 +26,4 @@ for (int i = 0; i < file.Length; i++)
 		}
 	}
 }
-File.WriteAllLines("recap.txt", file);
+File.WriteAllLines("recap.txt", file)
